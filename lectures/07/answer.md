@@ -232,6 +232,8 @@ Max Memory Used: 90 MB
 <!-- 宿題まで書き終え、もう AWS を使わないと決めたときに片付けて、この欄を書いて push します。
      期限を過ぎても発展を続ける場合は「後で行う」を選んで予定の時期を書き、片付けたらこの欄を書き直して push します。 -->
 
-- 片付けの状況：未実施（AWSリソースを保持中。後で行う）
-- `terraform destroy` の最後の行：未実施
-- state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：未実施
+- 片付けの状況：完了（2026年12月2日）
+- `terraform destroy` の最後の行：`Apply complete! Resources: 0 added, 0 changed, 37 destroyed.`
+- state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：削除完了。オブジェクトのバージョン49件、削除マーカー33件を削除した（バケット名は記載しない）。
+- 発展1で手動作成したGemini用Secrets Managerシークレット：削除要求が正常に受理された。
+- AWS CLIによる残存リソース確認：Lambda、S3、CloudFront、API Gateway、Cognito、CloudWatch Logs、Secrets Managerの各一覧に残存リソースがないことを確認した。
